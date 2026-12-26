@@ -1,0 +1,10 @@
+ANJALI BIRTHDAY SITE: UPLOAD KAISE KAREIN
+
+1) Is zip ko extract karo. 4 files milengi: index.html, music.mp3, purple-sky.jpg, purple-sky-v2.jpg
+2) GitHub repository kholo -> Add file -> Upload files.
+3) Purani index.html, music.mp3 aur purple-sky.jpg ki jagah ye teeno nayi files upload karo (same naam). purple-sky-v2.jpg bhi daal do.
+4) Commit changes dabao. 2-3 minute baad site update ho jayegi.
+5) Phone me link ke aakhir me ?v=5 laga ke kholo (jaise ...github.io/repo/?v=5), taaki purani file cache se na dikhe.
+6) Link sirf Anjali ko bhejo. Repository ka naam aisa rakho jo koi guess na kare.
+
+Baad me add karna hai: gaane ke naam/links, photos, voice note. Mujhe batao, main line daal dunga.
